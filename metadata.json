@@ -1,0 +1,6 @@
+{
+  "name": "AI 4K Video Upscaler & Frame Studio",
+  "description": "An AI-powered video studio that upscales videos to 4K and interpolates frames to 60fps, 120fps, or 240fps with advanced motion estimation, speed multipliers, and split-screen comparisons.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
